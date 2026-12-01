@@ -8,17 +8,20 @@ define(['app', 'angular', 'authentication'], function() { 'use strict';
 						{
 							title: "Sustainable Ocean Night at COP 17, Yerevan, Armenia",
 							description: "",
-							imageUrl: "app/images/carousel/Minister-addressing.jpg"
+							imageUrl: "app/images/carousel/Minister-addressing.jpg",
+							targetUrl: "https://enb.iisd.org/sustainable-ocean-night"
 						}, 
 						{
 							title: "Fifth SOI Global Dialogue with RSOs and RFBs",
 							description: "",
-							imageUrl: "app/images/carousel/Participants-group-photo.jpg"
+							imageUrl: "app/images/carousel/Participants-group-photo.jpg",
+							targetUrl: " https://www.cbd.int/meetings/SOI-OM-2026-01"
 						}, 
 						{
 							title: "SOI National Workshop for the Philippines",
 							description: "",
-							imageUrl: "app/images/carousel/soi-workshop-philippines.jpg"
+							imageUrl: "app/images/carousel/soi-workshop-philippines.jpg",
+							targetUrl: "https://www.cbd.int/doc/c/b90f/1b0c/fb37be838df2f87a8c64e407/soi-ws-2026-01-01-en.pdf"
 						}, 
 						{					
 							title: "SOI National Workshop for Malaysia",
