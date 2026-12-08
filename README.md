@@ -1,8 +1,6 @@
 # soi-portal
 Substainable Ocean Initiative Portal
 
-[![Dependency Status](https://david-dm.org/scbd/soi-portal.svg)](https://david-dm.org/scbd/soi-portal) [![Circle CI](https://circleci.com/gh/scbd/soi-portal/tree/master.svg?style=shield)](https://circleci.com/gh/scbd/soi-portal/tree/master)
-
 ## Run
 
 Requires Node `^22.23.4 || ^24.22.1 || >=26.12.1` (see `engines` in `package.json`).
